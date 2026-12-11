@@ -3,7 +3,7 @@
 # 🛡️ Xavier Margalef — CyberOps Portfolio
 
 **SOC & GRC Analyst · Blue Team & Incident Response · ISO 27001 & ENS**
-Técnico de soporte L3/SRE con más de 6 años de experiencia en entornos de producción, especializado ahora en seguridad defensiva (Blue Team) y gestión de riesgo (GRC).
+Más de 6 años como ingeniero L3/SRE en producción (Glovo - Delivery Hero), hoy en seguridad defensiva (Blue Team) y gestión del riesgo (GRC).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
 [![Email](https://img.shields.io/badge/Email-margalef.xr%40gmail.com-333?style=flat&logo=gmail&logoColor=white)](mailto:margalef.xr@gmail.com)
