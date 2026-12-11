@@ -18,7 +18,7 @@ Más de 6 años como ingeniero L3/SRE en producción (Glovo - Delivery Hero), ho
 
 Este portafolio reúne dos tipos de contenido, claramente separados para que se entienda de un vistazo qué es cada cosa:
 
-1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Junior Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). Desde diciembre de 2026 coordino la fase inicial de un SGSI ISO/IEC 27001:2022 en una empresa tecnológica.
+1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). Desde diciembre de 2026 coordino la fase inicial de un SGSI ISO/IEC 27001:2022 en una empresa tecnológica.
 2. **Laboratorios y ejercicios formativos** — prácticas, retos (TryHackMe, escenarios MAGERIT/ENS) y documentación técnica de mi formación en ciberseguridad.
 
 Metodología común a ambos: identificación de activos → análisis de riesgo (MAGERIT v3 / ENS) → hallazgos trazables a evidencia → corrección priorizada por impacto, alineado con ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD/NIS2.
