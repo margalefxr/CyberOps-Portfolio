@@ -7,7 +7,6 @@ Técnico de soporte L3/SRE con más de 6 años de experiencia en entornos de pro
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
 [![Email](https://img.shields.io/badge/Email-margalef.xr%40gmail.com-333?style=flat&logo=gmail&logoColor=white)](mailto:margalef.xr@gmail.com)
-![CompTIA Security+](https://img.shields.io/badge/CompTIA%20Security%2B-In%20Progress-informational)
 ![MS SC-200](https://img.shields.io/badge/MS%20SC--200-In%20Progress-informational)
 ![Location](https://img.shields.io/badge/Barcelona-Spain-lightgrey)
 
@@ -19,7 +18,7 @@ Técnico de soporte L3/SRE con más de 6 años de experiencia en entornos de pro
 
 Este portafolio reúne dos tipos de contenido, claramente separados para que se entienda de un vistazo qué es cada cosa:
 
-1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional actual (colaboraciones independientes + mi puesto actual como **Junior Cyber Security Analyst en Seccion9**, donde trabajo en auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible).
+1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Junior Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). Desde diciembre de 2026 coordino la fase inicial de un SGSI ISO/IEC 27001:2022 en **ActionTracker**.
 2. **Laboratorios y ejercicios formativos** — prácticas, retos (TryHackMe, escenarios MAGERIT/ENS) y documentación técnica de mi formación en ciberseguridad.
 
 Metodología común a ambos: identificación de activos → análisis de riesgo (MAGERIT v3 / ENS) → hallazgos trazables a evidencia → corrección priorizada por impacto, alineado con ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD/NIS2.
