@@ -13,7 +13,7 @@ Desglosé un incidente en pasos encadenados:
 
 ## Resultado
 
-Ninguno de estos fallos bastaba por sí solo para llegar a los datos de tarjetas. Son tres fallos básicos (XSS sin corregir, red plana y credenciales en claro) que se suman. De fondo hay un problema de gestión de proyectos IT: nadie priorizó corregir ninguno a tiempo.
+Para llegar a los datos de tarjetas hicieron falta tres fallos básicos juntos: XSS sin corregir, red plana y credenciales en claro. De fondo hay un problema de gestión de proyectos IT: nadie priorizó corregir ninguno a tiempo.
 
 ## Contexto normativo
 

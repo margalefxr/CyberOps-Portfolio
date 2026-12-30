@@ -8,7 +8,7 @@ En un servidor Ubuntu con una web corporativa en Docker (`web-corporativa`) enco
 
 ## Resultado
 
-El contenedor no estaba atacando la web. Estaba ahí porque nadie controlaba qué se desplegaba en ese host, que es un problema de gobierno de la plataforma.
+El contenedor llegó ahí porque nadie controlaba qué se desplegaba en ese host, un problema de gobierno de la plataforma.
 
 ## Qué haría en un entorno real
 

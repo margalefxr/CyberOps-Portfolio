@@ -8,7 +8,7 @@ Modelé una cadena de dependencias (sistema core de transferencias, middleware y
 
 ## Resultado
 
-El activo que conviene proteger primero no es el sistema core, que es el que ve el cliente. Es el servidor del que depende todo lo demás, el punto único de fallo (SPOF).
+El activo que conviene proteger primero es el servidor del que depende todo lo demás, el punto único de fallo (SPOF), aunque el que ve el cliente sea el sistema core.
 
 ## Contexto normativo
 

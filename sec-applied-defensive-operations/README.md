@@ -8,7 +8,7 @@ En cada escenario busqué la vulnerabilidad de fondo y no solo el ataque, clasif
 
 ## Resultado
 
-En la planta industrial el problema no era que se parcheara tarde. Faltaba un proceso de gestión de vulnerabilidades para OT/ICS, que funciona distinto que en IT porque parar para parchear puede parar la producción.
+En la planta industrial faltaba un proceso de gestión de vulnerabilidades para OT/ICS, que funciona distinto que en IT porque parar para parchear puede parar la producción.
 
 ## Contexto normativo
 

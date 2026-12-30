@@ -8,8 +8,8 @@ Calculé el valor propio y el acumulado de los activos y el impacto económico r
 
 ## Resultado
 
-En una administración pública lo más crítico es la disponibilidad del servicio al ciudadano, no el hardware. Una caída es un problema operativo y también de cumplimiento.
+En una administración pública lo más crítico es la disponibilidad del servicio al ciudadano. Una caída es un problema operativo y también de cumplimiento.
 
 ## Contexto normativo
 
-Para una entidad local española el ENS (RD 311/2022) es obligatorio, no una buena práctica opcional como en la empresa privada. Si el sistema tratara datos de ciudadanos (padrón, expedientes, tasas), también aplicaría el RGPD. Y con la trasposición de NIS2 parte de la administración local entrará en el perímetro de entidades supervisadas.
+Para una entidad local española el ENS (RD 311/2022) es obligatorio por ley. Si el sistema tratara datos de ciudadanos (padrón, expedientes, tasas), también aplicaría el RGPD. Y con la trasposición de NIS2 parte de la administración local entrará en el perímetro de entidades supervisadas.

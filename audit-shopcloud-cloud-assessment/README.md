@@ -8,7 +8,7 @@ Escaneé con WPScan, crucé las versiones con NVD y Wordfence y prioricé por CV
 
 ## Resultado
 
-El riesgo más alto no estaba en el plugin más conocido. Estaba en el que juntaba versión desactualizada y un vector de explotación creíble para esta tienda.
+El riesgo más alto salió del plugin que juntaba versión desactualizada y un vector de explotación creíble para esta tienda: WP File Manager.
 
 ## Contexto normativo
 

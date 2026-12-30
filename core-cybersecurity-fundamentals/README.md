@@ -8,7 +8,7 @@ En una máquina de laboratorio (`lab-nublar-os`) encontré varias debilidades y 
 
 ## Resultado
 
-Ninguna vulnerabilidad era crítica por sí sola. El compromiso salió de juntar varias menores, que es lo que pasa en la mayoría de intrusiones reales.
+El compromiso salió de juntar varias vulnerabilidades menores, que es lo que pasa en la mayoría de intrusiones reales.
 
 ## Por qué lo mantengo
 

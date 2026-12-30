@@ -8,7 +8,7 @@ Evalué la infraestructura que sostiene una web corporativa. Salieron 8 hallazgo
 
 ## Resultado
 
-Califiqué la postura de seguridad como Deficiente. No hubo un incidente confirmado; el motivo es que había varios componentes fuera de soporte y ningún proceso de actualización, y eso ya es un hallazgo de gestión de vulnerabilidades.
+Califiqué la postura de seguridad como Deficiente por los componentes fuera de soporte y la falta de un proceso de actualización, que ya es un hallazgo de gestión de vulnerabilidades aunque no hubiera incidente confirmado.
 
 ## Contexto normativo
 
