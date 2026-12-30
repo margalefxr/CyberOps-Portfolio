@@ -29,9 +29,9 @@ En los dos casos parto de los activos, valoro el riesgo con MAGERIT v3 o ENS, li
 | [`sec-hardening-network-labs`](./sec-hardening-network-labs) | Risk Assessment (MAGERIT v3 / ENS) | Valoración de activos y cálculo de impacto repercutido sobre un escenario de administración pública. |
 | [`sec-vulnerability-management-assessment`](./sec-vulnerability-management-assessment) | Vulnerability Management | Priorización y mitigación de hallazgos reales contra NIST NVD. |
 | [`sec-infrastructure-evaluation`](./sec-infrastructure-evaluation) | Seguridad lógica | Evaluación de control de accesos y seguridad lógica sobre una infraestructura corporativa simulada. |
-| [`sec-applied-defensive-operations`](./sec-applied-defensive-operations) | Defensive Operations | Evaluación de riesgos aplicada sobre infraestructura de red y seguridad lógica. |
+| [`sec-applied-defensive-operations`](./sec-applied-defensive-operations) | Defensive Operations | Evaluación de riesgos de seis escenarios de incidente: hospital, tecnológica, planta industrial, banca, robo de equipos e ingeniería social. |
 | [`sec-advanced-threat-mitigation`](./sec-advanced-threat-mitigation) | Threat Mitigation | Auditoría de seguridad sobre una plataforma web corporativa. |
-| [`sec-threat-hunting-operations`](./sec-threat-hunting-operations) | Threat Hunting | Valoración de activos y caza de amenazas aplicando MITRE ATT&CK. |
+| [`sec-threat-hunting-operations`](./sec-threat-hunting-operations) | Threat Hunting | Propagación de impacto en una cadena de dependencias (MAGERIT v3) y continuidad de negocio (BIA/BCP). |
 | [`secops-monitoring-soc-labs`](./secops-monitoring-soc-labs) | SOC / Monitorización | Investigación de un contenedor Docker no autorizado en un servidor de producción: triage, contención y análisis. |
 | [`secops-incident-forensics-ir`](./secops-incident-forensics-ir) | Forense / IR | Desglose de un incidente: cadena de ataque, evidencias y lecciones aprendidas. |
 | [`sec-gamified-defense-drills`](./sec-gamified-defense-drills) · [`secops-cli-automation`](./secops-cli-automation) · [`automation-bash-scripting`](./automation-bash-scripting) | Fundamentos / Scripting | Ejercicios introductorios de Python y Bash (CLI, permisos, automatización básica). Práctica de base. |

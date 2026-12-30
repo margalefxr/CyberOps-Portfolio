@@ -11,10 +11,10 @@ Alcance: reconocimiento interno no intrusivo de una red corporativa `/24` con 92
 
 ## Hallazgos destacados
 
-- Credenciales de administración de un dispositivo que viajan en claro por HTTP.
-- La infraestructura crítica (gestión remota de servidores, hipervisores, NAS) está en la misma red que los puestos de usuario. Es el hallazgo con más impacto del informe.
+- Credenciales de administración de una impresora que viajan en claro por HTTP (MAT-04), el hallazgo más grave.
+- La infraestructura crítica (gestión remota de servidores, hipervisores, NAS) está en la misma red que los puestos de usuario.
 - La administración remota del controlador de dominio es accesible desde toda la red de usuarios. NLA lo mitiga en parte, y lo comprobé durante el ejercicio.
-- Un servidor con una CVE conocida (CVSS 6.3) sin parchear desde hace más de un año.
+- Un servidor Apache 2.4.58 con CVE-2024-24795 (CVSS 6.3) sin parchear desde hace más de un año.
 
 ## Anonimización
 

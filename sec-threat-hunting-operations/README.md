@@ -1,6 +1,6 @@
 # Análisis de riesgo operacional · Propagación de impacto y BCP
 
-Metodología: impacto en cadena de dependencias con MAGERIT v3, salvaguardas con eficacia parcial en nodos intermedios y principios de continuidad de negocio (ISO 22301).
+Metodología: impacto en cadena de dependencias con MAGERIT v3, salvaguardas con eficacia parcial en nodos intermedios y análisis de impacto y continuidad de negocio (BIA/BCP).
 
 ## Qué hice
 

@@ -12,4 +12,4 @@ Califiqué la postura de seguridad como Deficiente por los componentes fuera de 
 
 ## Contexto normativo
 
-El informe traduce cada hallazgo a riesgo de negocio: interrupciones del servicio, pérdida de confianza y, si hay datos personales, obligaciones del RGPD. "PHP 7.2 está obsoleto" pasa a ser un incumplimiento del art. 32 (medidas técnicas y organizativas apropiadas). Si esta web forma parte de la cadena de suministro de otra empresa, también es lo que esa empresa debería mirar en su evaluación de riesgo de terceros.
+El informe traduce cada hallazgo a riesgo de negocio: interrupciones del servicio, pérdida de confianza y, si hay datos personales, obligaciones del RGPD. "PHP 7.0.33 fuera de soporte" pasa a ser un incumplimiento del art. 32 (medidas técnicas y organizativas apropiadas). Si esta web forma parte de la cadena de suministro de otra empresa, también es lo que esa empresa debería mirar en su evaluación de riesgo de terceros.

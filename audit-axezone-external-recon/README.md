@@ -10,7 +10,7 @@ Alcance: reconocimiento pasivo y de huella mínima sobre el dominio público de 
 
 ## Hallazgos destacados
 
-- Un subdominio con DNS huérfano que apunta a un recurso cloud liberado. Riesgo de *subdomain takeover*, CVSS 8.2.
+- Un subdominio con DNS huérfano que apunta a un recurso cloud liberado. Riesgo de *subdomain takeover*: CVSS 8.2 si se confirma la toma de control, algo que el reconocimiento pasivo no permite comprobar.
 - Cookies de seguimiento de Meta y TikTok que se cargan antes del consentimiento.
 - Dos proveedores SaaS de reservas sin contrato de encargado de tratamiento (DPA) verificado. Uno de ellos hace transferencia internacional de datos.
 - Sin cabeceras de seguridad HTTP, `xmlrpc.php` accesible y versiones de CMS y plugins a la vista. Crucé cada versión contra CVE reales y confirmé o descarté cada uno por versión exacta.

@@ -6,10 +6,9 @@ Metodología: reconstrucción de la cadena de ataque (kill chain), causa raíz t
 
 Desglosé un incidente en pasos encadenados:
 
-1. XSS en un portal web obsoleto (OWASP Top 10).
-2. Robo de sesión.
-3. Movimiento lateral hasta las bases de datos de tarjetas, porque la red no estaba segmentada.
-4. Exfiltración, más fácil por un script de backup con credenciales de administrador en texto plano.
+1. XSS en un portal web obsoleto (OWASP Top 10) y robo de sesión.
+2. Salto desde la red de soporte a las bases de datos de tarjetas, porque la red no estaba segmentada.
+3. Credenciales de administrador en texto plano en un script de backup, que facilitan la exfiltración.
 
 ## Resultado
 

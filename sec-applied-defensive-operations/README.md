@@ -1,6 +1,6 @@
-# Demuestra tus habilidades · Evaluación de riesgos en tres sectores
+# Demuestra tus habilidades · Evaluación de riesgos en seis escenarios
 
-Metodología: clasificación de incidentes (ciberseguridad o seguridad de la información), riesgo por impacto × probabilidad, salvaguardas técnicas y administrativas y ciclo PDCA. Tres escenarios: ransomware en un hospital, filtración de datos en una tecnológica y fallo de un PLC en una planta industrial.
+Metodología: clasificación de incidentes (ciberseguridad o seguridad de la información), riesgo por impacto × probabilidad, salvaguardas técnicas y administrativas y ciclo PDCA. Seis escenarios: ransomware en un hospital, filtración de datos en una tecnológica, fallo de un sistema crítico en una planta industrial, acceso no autorizado a un servidor bancario, robo de equipos con información sensible y fraude por ingeniería social.
 
 ## Qué hice
 
@@ -12,7 +12,7 @@ En la planta industrial faltaba un proceso de gestión de vulnerabilidades para 
 
 ## Contexto normativo
 
-Cada sector tiene su marco:
+Marco que miraría en tres de los casos si fueran reales (no forma parte del informe):
 
 | Sector | Marco | Por qué |
 |---|---|---|
