@@ -1,7 +1,5 @@
-# Gamified Defense Drills · Python Básico
+# Gamified Defense Drills · Python básico
 
-Ejercicio introductorio de Python (lógica de programa, estructuras de control) planteado como un mini-juego. Práctica de fundamentos de programación, no un ejercicio de seguridad ofensiva/defensiva en sí mismo pese al nombre del reto.
+Ejercicio introductorio de Python (lógica de programa y estructuras de control) planteado como un minijuego. Pese al nombre del reto, es práctica de programación y no de seguridad.
 
-## Por qué sigue aquí
-
-Saber programar, aunque sea a nivel básico, es lo que luego permite leer y adaptar PoCs públicos, escribir reglas de detección personalizadas o automatizar análisis en vez de depender solo de herramientas con interfaz gráfica.
+Lo dejo porque con algo de Python ya se pueden leer y adaptar PoC públicas, escribir reglas de detección propias o automatizar análisis.

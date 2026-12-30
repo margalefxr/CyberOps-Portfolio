@@ -1,9 +1,15 @@
-# El Contenedor Desconocido · Respuesta a Incidente en Docker
+# El contenedor desconocido · Respuesta a incidente en Docker
 
-**Metodología:** triage de contenedores (`docker ps`, inspección de imagen, logs), diferenciación entre activos autorizados y no autorizados, contención del contenedor sospechoso.
-**Qué se hizo:** sobre un servidor Ubuntu con un servicio web corporativo en Docker, identificación de un segundo contenedor (`worker-17`) no documentado ni autorizado, ejecutando junto al servicio legítimo (`web-corporativa`) — análisis de su imagen, comportamiento y contención.
-**Resultado clave:** el contenedor sospechoso no estaba explotando nada del servicio web — estaba ahí porque **nadie controlaba qué se desplegaba en ese host**, que es un problema de gobierno de la plataforma, no un ataque sofisticado.
+Metodología: triage de contenedores (`docker ps`, inspección de imagen, logs), separar lo autorizado de lo no autorizado y contener el contenedor sospechoso.
 
-## Más allá del ejercicio: supply chain de contenedores, no solo "incidente raro"
+## Qué hice
 
-Un contenedor no autorizado en un host de producción es el ejemplo de manual de **riesgo de cadena de suministro de software** aplicado a contenedores: ¿de dónde viene la imagen?, ¿tiene procedencia verificada (firma/SLSA), o pudo entrar por un pipeline CI/CD sin control de qué imágenes se permite desplegar? La industria responde a esto con **escaneo de imágenes antes de desplegar, políticas de admisión (admission controllers) que bloquean imágenes no firmadas, y un registro privado como única fuente permitida** — en lugar de descubrir el contenedor sospechoso a posteriori con `docker ps`, como en este ejercicio. La guía de referencia aquí es la de **CISA/NSA sobre seguridad de Kubernetes/contenedores**: "detectar lo inesperado" está bien como respuesta a incidente, pero el objetivo de un programa maduro es que lo inesperado nunca llegue a ejecutarse.
+En un servidor Ubuntu con una web corporativa en Docker (`web-corporativa`) encontré un segundo contenedor, `worker-17`, que no estaba documentado ni autorizado. Analicé su imagen y su comportamiento y lo contuve.
+
+## Resultado
+
+El contenedor no estaba atacando la web. Estaba ahí porque nadie controlaba qué se desplegaba en ese host, que es un problema de gobierno de la plataforma.
+
+## Qué haría en un entorno real
+
+Es un caso de cadena de suministro de software aplicado a contenedores. Habría que saber de dónde viene la imagen, si está firmada (SLSA) y si pudo entrar por un pipeline CI/CD sin control. Lo normal es escanear imágenes antes de desplegar, usar admission controllers que bloqueen imágenes sin firma y permitir solo un registro privado. Así no dependes de encontrarlo después con `docker ps`. La referencia es la guía de CISA y NSA sobre seguridad en Kubernetes.

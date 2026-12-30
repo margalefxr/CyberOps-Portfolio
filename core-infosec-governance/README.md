@@ -1,9 +1,15 @@
-# Fundamentos de Gobierno de la Seguridad de la Información
+# Fundamentos de gobierno de la seguridad de la información
 
-**Metodología:** principios de gobierno de la seguridad (políticas, roles, monitorización continua) ilustrados mediante analogías con sistemas de detección fuera del ámbito puramente informático (sensores IoT de fuga de agua/gas).
-**Qué se hizo:** desarrollo del paralelismo entre un sistema de monitorización IoT (sensor → alerta → centro de operaciones) y un SOC (agente/endpoint → alerta → analista), para fijar el principio de que **el tiempo de detección y respuesta es el factor crítico**, no la herramienta concreta.
-**Resultado clave:** la arquitectura de seguridad y la de monitorización de infraestructura física comparten la misma lógica de fondo — detectar lo anómalo rápido y actuar antes de que escale.
+Metodología: principios de gobierno de la seguridad (políticas, roles, monitorización continua) explicados con una analogía de sensores IoT de fuga de agua y gas.
 
-## Más allá del ejercicio: gobierno como disciplina, no como checklist
+## Qué hice
 
-El gobierno de la seguridad de la información (dominio que cubren ISO/IEC 27001:2022 en sus cláusulas 5-10, o el marco COBIT) no es la parte "burocrática" de la ciberseguridad — es la que decide **quién es responsable de que el sensor del ejemplo esté bien calibrado, quién revisa la alerta, y qué pasa si nadie lo hace**. En la práctica de mercado actual esto se traduce en KPIs de gobierno muy concretos: MTTD/MTTR (tiempo medio de detección/respuesta), cobertura de activos monitorizados, y revisión periódica de que las políticas siguen vigentes frente a nuevas amenazas. Un analista que entiende gobierno, además de operar la herramienta, es el que puede explicarle a un comité de dirección *por qué* el SOC necesita más presupuesto — no solo operar el SIEM.
+Comparé un sistema de monitorización IoT (sensor, alerta, centro de operaciones) con un SOC (agente en el endpoint, alerta, analista). La idea era fijar que lo que más pesa es el tiempo de detección y respuesta, no la herramienta.
+
+## Resultado
+
+La seguridad informática y la monitorización de infraestructura física siguen la misma lógica: detectar lo anómalo pronto y actuar antes de que crezca.
+
+## Relación con GRC
+
+El gobierno de la seguridad (cláusulas 5 a 10 de ISO/IEC 27001:2022, o COBIT) decide quién es responsable de que el sensor esté bien calibrado, quién revisa la alerta y qué pasa si nadie lo hace. En la práctica se mide con indicadores como MTTD y MTTR, la cobertura de activos monitorizados y la revisión periódica de las políticas. Con esos números se puede explicar a dirección por qué el SOC necesita más presupuesto.

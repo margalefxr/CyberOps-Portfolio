@@ -1,42 +1,26 @@
-<div align="center">
+# CyberOps Portfolio · Xavier Margalef
 
-# 🛡️ Xavier Margalef — CyberOps Portfolio
+Consultor GRC con base de SOC e Incident Response. ISO 27001, ENS y MAGERIT v3. 7 años en IT, los últimos como L3/SRE en producción en Glovo (Delivery Hero). Ahora preparo la SC-200 de Microsoft.
 
-**SOC & GRC Analyst · Blue Team & Incident Response · ISO 27001 & ENS**
-7 años en IT, los últimos como L3/SRE en producción (Glovo - Delivery Hero), hoy en gestión del riesgo (GRC) y seguridad defensiva (Blue Team).
+[LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/) · [margalef.xr@gmail.com](mailto:margalef.xr@gmail.com) · Barcelona
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
-[![Email](https://img.shields.io/badge/Email-margalef.xr%40gmail.com-333?style=flat&logo=gmail&logoColor=white)](mailto:margalef.xr@gmail.com)
-![MS SC-200](https://img.shields.io/badge/MS%20SC--200-In%20Progress-informational)
-![Location](https://img.shields.io/badge/Barcelona-Spain-lightgrey)
+Aquí hay dos cosas distintas y las tengo separadas:
 
-</div>
+1. Auditorías reales sobre infraestructura de terceros, con autorización expresa. Salen de colaboraciones independientes y de mi etapa como Cyber Security Analyst en Seccion9 (sep – nov 2026), donde hice auditorías EASM de superficie de ataque externa, correlación de amenazas con un honeypot, Wazuh, Suricata y Zeek, y bastionado con Ansible después de cada auditoría.
+2. Laboratorios y ejercicios de mi formación en ciberseguridad: prácticas, retos de TryHackMe, escenarios con MAGERIT y ENS y apuntes técnicos.
 
----
+En los dos casos parto de los activos, valoro el riesgo con MAGERIT v3 o ENS, ligo cada hallazgo a su evidencia y ordeno las correcciones por impacto. Uso como referencia ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD y NIS2. Las técnicas ATT&CK de los informes las comprobé contra Enterprise v20.2 (diciembre de 2026) y ninguna está retirada ni sustituida.
 
-## 🧭 Sobre este repositorio
-
-Este portafolio reúne dos tipos de contenido, claramente separados para que se entienda de un vistazo qué es cada cosa:
-
-1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). En diciembre de 2026 coordiné la fase documental de un SGSI ISO/IEC 27001:2022.
-2. **Laboratorios y ejercicios formativos** — prácticas, retos (TryHackMe, escenarios MAGERIT/ENS) y documentación técnica de mi formación en ciberseguridad.
-
-Metodología común a ambos: identificación de activos → análisis de riesgo (MAGERIT v3 / ENS) → hallazgos trazables a evidencia → corrección priorizada por impacto, alineado con ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD/NIS2. Las técnicas ATT&CK citadas en los informes se han comprobado contra la versión Enterprise v20.2 (diciembre de 2026): ninguna está retirada ni sustituida.
-
----
-
-## 🔍 Auditorías reales
+## Auditorías reales
 
 | Proyecto | Tipo | Resumen |
 |---|---|---|
-| [`audit-axezone-external-recon`](./audit-axezone-external-recon) | Reconocimiento externo (OSINT / recon pasivo) | Huella digital externa de una cadena de locales: 19 hallazgos, desde un DNS huérfano con riesgo de *subdomain takeover* (CVSS 8.2) hasta dependencias de terceros sin DPA verificado. Metodología propia **[MSA](https://github.com/margalefxr/MSA-Playbook)-Recon**, correlación RGPD/LSSI-CE/ISO 27001/ENS. |
-| [`audit-moldtek-internal-network`](./audit-moldtek-internal-network) | Reconocimiento de red interna | Red corporativa `/24` (92 hosts activos): segmentación deficiente de infraestructura crítica, credenciales en claro, CVE sin parchear. Metodología propia **[MSA](https://github.com/margalefxr/MSA-Playbook)-Interno**, correlación MITRE ATT&CK/ISO 27001/NIS2/CIS Controls v8. Incluye informe técnico + resumen ejecutivo de una página. |
+| [`audit-axezone-external-recon`](./audit-axezone-external-recon) | Reconocimiento externo (OSINT / recon pasivo) | Huella digital externa de una cadena de locales: 19 hallazgos. El más grave, un DNS huérfano con riesgo de *subdomain takeover* (CVSS 8.2); también dependencias de terceros sin DPA verificado. Metodología propia **[MSA](https://github.com/margalefxr/MSA-Playbook)-Recon**, correlación RGPD/LSSI-CE/ISO 27001/ENS. |
+| [`audit-moldtek-internal-network`](./audit-moldtek-internal-network) | Reconocimiento de red interna | Red corporativa `/24` (92 hosts activos): segmentación deficiente de infraestructura crítica, credenciales en claro, CVE sin parchear. Metodología propia **[MSA](https://github.com/margalefxr/MSA-Playbook)-Interno**, correlación MITRE ATT&CK/ISO 27001/NIS2/CIS Controls v8. Con informe técnico y resumen ejecutivo de una página. |
 
-> **Confidencialidad:** los datos que permitirían identificar al cliente real (dominio, IPs públicas, proveedores, nombres de empleados) se sustituyeron por valores ficticios antes de publicarse, conforme al RGPD y a la confidencialidad profesional habitual. Metodología, hallazgos, severidad (CVSS/CWE) y correcciones son fieles al trabajo original. Cada carpeta detalla en su README qué se anonimizó.
+> Confidencialidad: los datos que permitirían identificar al cliente real (dominio, IPs públicas, proveedores, nombres de empleados) se sustituyeron por valores ficticios antes de publicarse, conforme al RGPD y a la confidencialidad profesional habitual. Metodología, hallazgos, severidad (CVSS/CWE) y correcciones son fieles al trabajo original. Cada carpeta detalla en su README qué se anonimizó.
 
----
-
-## 📚 Laboratorios y ejercicios formativos
+## Laboratorios y ejercicios formativos
 
 | Proyecto | Área | Contenido |
 |---|---|---|
@@ -48,32 +32,24 @@ Metodología común a ambos: identificación de activos → análisis de riesgo 
 | [`sec-applied-defensive-operations`](./sec-applied-defensive-operations) | Defensive Operations | Evaluación de riesgos aplicada sobre infraestructura de red y seguridad lógica. |
 | [`sec-advanced-threat-mitigation`](./sec-advanced-threat-mitigation) | Threat Mitigation | Auditoría de seguridad sobre una plataforma web corporativa. |
 | [`sec-threat-hunting-operations`](./sec-threat-hunting-operations) | Threat Hunting | Valoración de activos y caza de amenazas aplicando MITRE ATT&CK. |
-| [`secops-monitoring-soc-labs`](./secops-monitoring-soc-labs) | SOC / Monitorización | Investigación de un contenedor Docker no autorizado en un servidor de producción — triage, contención y análisis. |
-| [`secops-incident-forensics-ir`](./secops-incident-forensics-ir) | Forense / IR | Desglose de un incidente complejo: cadena de ataque, evidencia y lecciones aprendidas. |
-| [`sec-gamified-defense-drills`](./sec-gamified-defense-drills) · [`secops-cli-automation`](./secops-cli-automation) · [`automation-bash-scripting`](./automation-bash-scripting) | Fundamentos / Scripting | Ejercicios introductorios de Python y Bash (CLI, permisos, automatización básica) — práctica de base, no auditorías. |
+| [`secops-monitoring-soc-labs`](./secops-monitoring-soc-labs) | SOC / Monitorización | Investigación de un contenedor Docker no autorizado en un servidor de producción: triage, contención y análisis. |
+| [`secops-incident-forensics-ir`](./secops-incident-forensics-ir) | Forense / IR | Desglose de un incidente: cadena de ataque, evidencias y lecciones aprendidas. |
+| [`sec-gamified-defense-drills`](./sec-gamified-defense-drills) · [`secops-cli-automation`](./secops-cli-automation) · [`automation-bash-scripting`](./automation-bash-scripting) | Fundamentos / Scripting | Ejercicios introductorios de Python y Bash (CLI, permisos, automatización básica). Práctica de base. |
 | [`core-cybersecurity-fundamentals`](./core-cybersecurity-fundamentals) · [`core-infosec-governance`](./core-infosec-governance) | Fundamentos / Gobierno | Fundamentos de ciberseguridad y gobierno de la seguridad de la información. |
 | [`knowledge-base-engineering`](./knowledge-base-engineering) | Base de conocimiento | Apuntes técnicos de referencia (incl. stack Microsoft/Azure). |
-| [`profile-career-roadmap`](./profile-career-roadmap) | — | Trayectoria resumida; CV a petición. |
+| [`profile-career-roadmap`](./profile-career-roadmap) | Perfil | Trayectoria resumida; CV a petición. |
 
----
+## Stack técnico
 
-## 🛠️ Stack técnico
+- Seguridad ofensiva y recon: Nmap · Burp Suite · OWASP ZAP · Metasploit · OpenVAS · WPScan · Kali Linux
+- SOC y monitorización: Splunk · Elastic Stack · Kibana · Microsoft Sentinel · Sysmon · Datadog · Grafana
+- Metodologías: MAGERIT v3 · ENS (RD 311/2022) · ISO/IEC 27001:2022 · NIST SP 800-115 · MITRE ATT&CK · CIS Controls v8 · PTES · OWASP WSTG
+- Normativa: RGPD/LOPDGDD · LSSI-CE · NIS2
+- Plataformas y lenguajes: Linux · Windows · Python · Bash · SQL · REST APIs · HTTP/S · DNS · TCP/IP · Git
 
-**Seguridad ofensiva / recon:** Nmap · Burp Suite · OWASP ZAP · Metasploit · OpenVAS · WPScan · Kali Linux
-**SOC / Monitorización:** Splunk · Elastic Stack · Kibana · Microsoft Sentinel · Sysmon · Datadog · Grafana
-**Metodologías:** MAGERIT v3 · ENS (RD 311/2022) · ISO/IEC 27001:2022 · NIST SP 800-115 · MITRE ATT&CK · CIS Controls v8 · PTES · OWASP WSTG
-**Normativa:** RGPD/LOPDGDD · LSSI-CE · NIS2
-**Plataformas / lenguajes:** Linux · Windows · Python · Bash · SQL · REST APIs · HTTP/S · DNS · TCP/IP · Git
+## Repositorios relacionados
 
-## 🔗 Repositorios relacionados
-
-| Repositorio | Qué es |
-|---|---|
-| [**iso27001-isms-kit**](https://github.com/margalefxr/iso27001-isms-kit) | Caso práctico razonado de SGSI ISO 27001 (riesgos, SoA, decisiones y coste) y el kit de método y plantillas con el que se hizo |
-| [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría/pentesting (MSA) aplicada en las dos auditorías reales de este repositorio — de reconocimiento a plantilla de informe final |
-| [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas (Suricata IDS, segmentación de red, TLS 1.3) — el lado Blue Team/arquitectura, en espejo de las auditorías ofensivas de aquí |
-| [**pe89-chacha20**](https://github.com/margalefxr/pe89-chacha20) | Análisis de seguridad criptográfica (ChaCha20, Diffie-Hellman) con tests y trazabilidad de decisiones |
-
-## 📫 Contacto
-
-[LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/) · [margalef.xr@gmail.com](mailto:margalef.xr@gmail.com) · Barcelona, España
+- [iso27001-isms-kit](https://github.com/margalefxr/iso27001-isms-kit): caso práctico de SGSI ISO 27001 (riesgos, SoA, decisiones y coste) y las plantillas con las que lo hice.
+- [MSA-Playbook](https://github.com/margalefxr/MSA-Playbook): mi método de auditoría, el que usé en las dos auditorías reales de aquí.
+- [OpsMatrix Lab](https://github.com/margalefxr/opsmatrix-lab): infraestructura defensiva por capas con Suricata, segmentación de red y TLS 1.3.
+- [pe89-chacha20](https://github.com/margalefxr/pe89-chacha20): análisis criptográfico de ChaCha20 y Diffie-Hellman, con tests y las decisiones explicadas.

@@ -1,9 +1,15 @@
-# Análisis de Riesgo Operacional · Propagación de Impacto y BCP
+# Análisis de riesgo operacional · Propagación de impacto y BCP
 
-**Metodología:** cuantificación de impacto en cadena de dependencias (MAGERIT v3), aplicación de salvaguardas con eficacia parcial sobre nodos intermedios, principios de **Business Continuity Planning (ISO 22301)**.
-**Qué se hizo:** modelado de la propagación de una degradación desde un componente base (Servidor D) hacia dos nodos intermedios en paralelo (B y C) y su convergencia final sobre el activo crítico superior (Sistema A), con y sin salvaguardas.
-**Resultado clave:** la eficacia de una salvaguarda se calcula sobre el impacto parcial ya recibido por el nodo, no restando directamente del daño original — un matiz metodológico que cambia el resultado final y que suele ser el error más común al estimar riesgo residual.
+Metodología: impacto en cadena de dependencias con MAGERIT v3, salvaguardas con eficacia parcial en nodos intermedios y principios de continuidad de negocio (ISO 22301).
 
-## Más allá del ejercicio: de la hoja de cálculo al mapa de detección
+## Qué hice
 
-Este mismo ejercicio de propagación de impacto es, en un SOC real, la base para decidir **dónde instrumentar detección primero**. Si un atacante compromete el nodo base (Servidor D), las técnicas de MITRE ATT&CK relevantes (movimiento lateral, escalada hacia los nodos B/C) son exactamente los puntos donde un programa de **Threat Hunting** maduro coloca sus hipótesis de caza: no se cazan amenazas al azar, se cazan donde el análisis de impacto dice que una intrusión haría más daño. Unir BCP/MAGERIT con Threat Hunting —en lugar de tratarlos como disciplinas separadas— es la diferencia entre un SOC reactivo y uno que prioriza su tiempo de detección según el impacto real de negocio, no según el volumen de alertas.
+Modelé cómo una degradación del servidor D pasa a dos nodos en paralelo (B y C) y acaba en el activo crítico (sistema A), con y sin salvaguardas.
+
+## Resultado
+
+La eficacia de una salvaguarda se aplica sobre el impacto que ya ha recibido el nodo, no sobre el daño original. Parece un detalle, pero cambia el resultado final y es un error habitual al calcular el riesgo residual.
+
+## Relación con threat hunting
+
+En un SOC este análisis sirve para decidir dónde poner detección primero. Si alguien compromete el servidor D, las técnicas de MITRE ATT&CK que interesan son las de movimiento lateral y escalada hacia B y C, y ahí es donde tiene sentido plantear hipótesis de caza. Así se prioriza por impacto de negocio y no por volumen de alertas.

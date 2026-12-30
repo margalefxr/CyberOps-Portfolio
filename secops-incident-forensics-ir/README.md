@@ -1,9 +1,20 @@
-# Desglosa un Incidente Complejo · Forense e Incident Response
+# Desglosa un incidente complejo · Forense e Incident Response
 
-**Metodología:** reconstrucción de la cadena de ataque paso a paso (kill chain), clasificación de causa raíz técnica vs. organizativa, correlación con obligaciones normativas.
-**Qué se hizo:** desglose de un incidente con tres pasos encadenados — XSS en un portal web obsoleto (OWASP Top 10) → robo de sesión → movimiento lateral por falta de segmentación de red hacia bases de datos de tarjetas → exfiltración facilitada por un script de backup con credenciales de administrador en texto plano.
-**Resultado clave:** ninguno de los tres pasos técnicos habría bastado por sí solo para comprometer datos de tarjetas — el incidente "complejo" es en realidad tres fallos básicos (XSS sin corregir, red plana, credenciales en claro) que se habilitan entre sí. El fallo real, de fondo, es de **gestión de proyectos IT**: nadie priorizó corregir ninguno de los tres a tiempo.
+Metodología: reconstrucción de la cadena de ataque (kill chain), causa raíz técnica frente a organizativa y obligaciones normativas.
 
-## Más allá del ejercicio: por qué el reloj regulatorio ya corre
+## Qué hice
 
-El propio ejercicio pregunta qué auditoría específica "reprueba" la empresa al llegar a los datos de tarjeta — y la respuesta (**PCI-DSS**) es solo la mitad de la foto regulatoria actual. Con **NIS2** ya transpuesta en la mayoría de estados miembros, una brecha de esta magnitud en una entidad dentro de su perímetro activa un **aviso temprano en 24 horas y una notificación formal en 72 horas**, no cuando el equipo termine la investigación forense. Esto cambia por completo cómo se diseña un playbook de IR: la cadena técnica (XSS → movimiento lateral → credenciales expuestas) se investiga con calma, pero la decisión de "¿esto activa notificación regulatoria?" tiene que tomarse en las primeras horas, en paralelo, no al final. Un IR maduro de 2026 no es solo contener y erradicar — es contener, erradicar y **arrancar el reloj regulatorio correcto** desde el minuto uno.
+Desglosé un incidente en pasos encadenados:
+
+1. XSS en un portal web obsoleto (OWASP Top 10).
+2. Robo de sesión.
+3. Movimiento lateral hasta las bases de datos de tarjetas, porque la red no estaba segmentada.
+4. Exfiltración, más fácil por un script de backup con credenciales de administrador en texto plano.
+
+## Resultado
+
+Ninguno de estos fallos bastaba por sí solo para llegar a los datos de tarjetas. Son tres fallos básicos (XSS sin corregir, red plana y credenciales en claro) que se suman. De fondo hay un problema de gestión de proyectos IT: nadie priorizó corregir ninguno a tiempo.
+
+## Contexto normativo
+
+El ejercicio pregunta qué auditoría suspende la empresa al llegar a los datos de tarjeta, y la respuesta es PCI-DSS. Si además la entidad está en el perímetro de NIS2, una brecha así obliga a una alerta temprana en 24 horas y a la notificación en 72, aunque la investigación forense no haya terminado. Por eso en el playbook de IR la pregunta de si hay que notificar va en paralelo a la contención desde las primeras horas.

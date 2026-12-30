@@ -1,9 +1,15 @@
-# TechSecure · Evaluación de Seguridad Lógica y Control de Accesos
+# TechSecure · Evaluación de seguridad lógica y control de accesos
 
-**Metodología:** matriz de accesos, análisis de incidentes (acceso no controlado, dispositivo no autorizado conectado a la red), evaluación de riesgo por impacto × probabilidad, ciclo PDCA.
-**Qué se hizo:** reconstrucción de dos incidentes de control de acceso (una cuenta con permisos excesivos, un dispositivo no gestionado conectado a la red corporativa) y propuesta de salvaguardas técnicas y de proceso.
-**Resultado clave:** en ambos casos la causa raíz no es un fallo técnico puntual, sino la ausencia de un modelo de acceso basado en **mínimo privilegio** y de un proceso de **gestión de activos/NAC** que detecte dispositivos desconocidos antes de que se conecten.
+Metodología: matriz de accesos, análisis de incidentes, riesgo por impacto × probabilidad y ciclo PDCA.
 
-## Más allá del ejercicio: de "lista de permisos" a Zero Trust
+## Qué hice
 
-Una matriz de accesos estática es el punto de partida, pero el mercado ya no evalúa el control de acceso así: la tendencia (y lo que preguntan hoy en procesos de SOC/IAM) es **Zero Trust** — verificar continuamente identidad, dispositivo y contexto en cada petición, no solo en el login, y tratar cada dispositivo no inventariado como no confiable por defecto (**NAC — Network Access Control**). El caso del "dispositivo no autorizado conectado a la red" de este ejercicio es, en una red real, exactamente lo que detecta un sistema NAC o un EDR con descubrimiento de activos — y lo que, sin eso, se convierte en el punto de entrada favorito para moverse lateralmente hacia activos más críticos (ver el caso de segmentación en `audit-moldtek-internal-network`, donde el mismo patrón aparece con un ejemplo real).
+Reconstruí dos incidentes de control de acceso, una cuenta con permisos de más y un dispositivo no gestionado conectado a la red corporativa, y propuse salvaguardas técnicas y de proceso.
+
+## Resultado
+
+En los dos casos la causa raíz era la misma: no había un modelo de acceso por mínimo privilegio ni un proceso de gestión de activos y NAC que detectara equipos desconocidos.
+
+## Contexto
+
+Una matriz de accesos fija es el punto de partida. En procesos de SOC e IAM ahora preguntan por Zero Trust: verificar identidad, dispositivo y contexto en cada petición y no solo en el login, y tratar como no confiable cualquier equipo que no esté en el inventario (NAC). El dispositivo no autorizado de este ejercicio es lo que detectaría un NAC o un EDR con descubrimiento de activos. Sin eso, es por donde se entra para moverse lateralmente. En [`audit-moldtek-internal-network`](../audit-moldtek-internal-network) sale el mismo problema de segmentación en una red real.
