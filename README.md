@@ -69,6 +69,7 @@ Metodología común a ambos: identificación de activos → análisis de riesgo 
 
 | Repositorio | Qué es |
 |---|---|
+| [**iso27001-isms-kit**](https://github.com/margalefxr/iso27001-isms-kit) | Caso práctico razonado de SGSI ISO 27001 (riesgos, SoA, decisiones y coste) y el kit de método y plantillas con el que se hizo |
 | [**MSA-Playbook**](https://github.com/margalefxr/MSA-Playbook) | Metodología propia de auditoría/pentesting (MSA) aplicada en las dos auditorías reales de este repositorio — de reconocimiento a plantilla de informe final |
 | [**OpsMatrix Lab**](https://github.com/margalefxr/opsmatrix-lab) | Infraestructura defensiva por capas (Suricata IDS, segmentación de red, TLS 1.3) — el lado Blue Team/arquitectura, en espejo de las auditorías ofensivas de aquí |
 | [**pe89-chacha20**](https://github.com/margalefxr/pe89-chacha20) | Análisis de seguridad criptográfica (ChaCha20, Diffie-Hellman) con tests y trazabilidad de decisiones |
