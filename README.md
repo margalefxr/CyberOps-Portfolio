@@ -21,7 +21,7 @@ Este portafolio reúne dos tipos de contenido, claramente separados para que se 
 1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). En diciembre de 2026 coordiné la fase documental de un SGSI ISO/IEC 27001:2022.
 2. **Laboratorios y ejercicios formativos** — prácticas, retos (TryHackMe, escenarios MAGERIT/ENS) y documentación técnica de mi formación en ciberseguridad.
 
-Metodología común a ambos: identificación de activos → análisis de riesgo (MAGERIT v3 / ENS) → hallazgos trazables a evidencia → corrección priorizada por impacto, alineado con ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD/NIS2.
+Metodología común a ambos: identificación de activos → análisis de riesgo (MAGERIT v3 / ENS) → hallazgos trazables a evidencia → corrección priorizada por impacto, alineado con ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD/NIS2. Las técnicas ATT&CK citadas en los informes se han comprobado contra la versión Enterprise v20.2 (diciembre de 2026): ninguna está retirada ni sustituida.
 
 ---
 
