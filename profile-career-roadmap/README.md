@@ -1,5 +1,5 @@
 # Profile & Career Roadmap
 
-CV actualizado (`docs/xavier-margalef-soc-sre-final.tex` + PDF) y plan de carrera. Fuente de la verdad sobre mi trayectoria profesional real: rol actual (Seccion9, part-time), historial en Glovo/Delivery Hero, Webhelp y experiencia previa.
+Mi trayectoria actualizada está en [LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/). El CV en PDF lo envío a petición, adaptado al puesto: [margalef.xr@gmail.com](mailto:margalef.xr@gmail.com).
 
-Mantenido en sincronía con mi [LinkedIn](https://www.linkedin.com/in/xaviermargaleftech/) y con la narrativa del [README principal del repositorio](../README.md) sobre qué trabajo es auditoría real frente a laboratorio formativo.
+Resumen: 7 años en IT, de soporte cloud (Google Cloud) a L3/SRE en producción en Glovo (Delivery Hero); Cyber Security Analyst en Seccion9 (sep-nov 2026) y coordinación de la fase documental de un SGSI ISO/IEC 27001:2022 (dic 2026), cuyo método está publicado aparte.

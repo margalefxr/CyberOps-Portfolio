@@ -3,7 +3,7 @@
 # 🛡️ Xavier Margalef — CyberOps Portfolio
 
 **SOC & GRC Analyst · Blue Team & Incident Response · ISO 27001 & ENS**
-Más de 6 años como ingeniero L3/SRE en producción (Glovo - Delivery Hero), hoy en seguridad defensiva (Blue Team) y gestión del riesgo (GRC).
+7 años en IT, los últimos como L3/SRE en producción (Glovo - Delivery Hero), hoy en gestión del riesgo (GRC) y seguridad defensiva (Blue Team).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xaviermargaleftech/)
 [![Email](https://img.shields.io/badge/Email-margalef.xr%40gmail.com-333?style=flat&logo=gmail&logoColor=white)](mailto:margalef.xr@gmail.com)
@@ -18,7 +18,7 @@ Más de 6 años como ingeniero L3/SRE en producción (Glovo - Delivery Hero), ho
 
 Este portafolio reúne dos tipos de contenido, claramente separados para que se entienda de un vistazo qué es cada cosa:
 
-1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). Desde diciembre de 2026 coordino la fase inicial de un SGSI ISO/IEC 27001:2022 en una empresa tecnológica.
+1. **Auditorías reales** — trabajo de campo sobre infraestructura de terceros, con autorización expresa, realizado en el marco de mi actividad profesional (colaboraciones independientes + mi etapa como **Cyber Security Analyst en Seccion9**, sep-nov 2026, con auditorías EASM de superficie de ataque externa, correlación de amenazas vía honeypot/SIEM/NIDS — Wazuh, Suricata, Zeek — y hardening post-auditoría con Ansible). En diciembre de 2026 coordiné la fase documental de un SGSI ISO/IEC 27001:2022.
 2. **Laboratorios y ejercicios formativos** — prácticas, retos (TryHackMe, escenarios MAGERIT/ENS) y documentación técnica de mi formación en ciberseguridad.
 
 Metodología común a ambos: identificación de activos → análisis de riesgo (MAGERIT v3 / ENS) → hallazgos trazables a evidencia → corrección priorizada por impacto, alineado con ISO/IEC 27001, NIST SP 800-115, MITRE ATT&CK, CIS Controls v8 y, cuando aplica, RGPD/NIS2.
@@ -53,7 +53,7 @@ Metodología común a ambos: identificación de activos → análisis de riesgo 
 | [`sec-gamified-defense-drills`](./sec-gamified-defense-drills) · [`secops-cli-automation`](./secops-cli-automation) · [`automation-bash-scripting`](./automation-bash-scripting) | Fundamentos / Scripting | Ejercicios introductorios de Python y Bash (CLI, permisos, automatización básica) — práctica de base, no auditorías. |
 | [`core-cybersecurity-fundamentals`](./core-cybersecurity-fundamentals) · [`core-infosec-governance`](./core-infosec-governance) | Fundamentos / Gobierno | Fundamentos de ciberseguridad y gobierno de la seguridad de la información. |
 | [`knowledge-base-engineering`](./knowledge-base-engineering) | Base de conocimiento | Apuntes técnicos de referencia (incl. stack Microsoft/Azure). |
-| [`profile-career-roadmap`](./profile-career-roadmap) | — | CV y plan de carrera. |
+| [`profile-career-roadmap`](./profile-career-roadmap) | — | Trayectoria resumida; CV a petición. |
 
 ---
 
